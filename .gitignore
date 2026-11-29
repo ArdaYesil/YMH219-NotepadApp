@@ -1,0 +1,25 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+TestResults/
+*.log
+.vscode/
+.idea/
+
+# Uygulamanın ürettiği dosyalar
+notes.json
+notes.bozuk_*.json
+notlar_yedek_*.json
+
+# Yayınlanmış tek dosya exe (GitHub'a gitmesin)
+Exe/
